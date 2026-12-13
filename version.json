@@ -1,0 +1,14 @@
+{
+  "appId": "com.swipetosurvive.game",
+  "versionName": "1.1",
+  "versionCode": 2,
+  "minimumVersionCode": 1,
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/shirsho-2003/Swipe-To-Survive-Test-Releases/releases/download/test-v1.1/app-debug.apk",
+  "sha256": "16231E9561C5F091CE44244DFB976E414C654A36CF79BE23E7A0D446C7CA6143",
+  "releaseNotes": [
+    "Test Version 1.1",
+    "Main Menu integration",
+    "In-game updater download and SHA-256 verification testing"
+  ]
+}
